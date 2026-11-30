@@ -1429,6 +1429,15 @@
       "sha256": "c17150db23431b592b459329fde5e7e544a95cc872c2114b2a8c270b8afad9d0"
     },
     {
+      "version": "7.4.14",
+      "branch": "7.4",
+      "pdf_url": "https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/d1eb2126-e397-11f1-831c-8acd96f18539/fortios-v7.4.14-release-notes.pdf",
+      "etag": "0c38f7da9db0a452aa33f160464818de",
+      "last_modified": "Mon, 30 Nov 2026 16:44:01 GMT",
+      "size": 611186,
+      "sha256": "ef7fd6ae5630f5dcc20700f7189baaceea3de95968a92366c24a4102cd04220e"
+    },
+    {
       "version": "7.6.0",
       "branch": "7.6",
       "pdf_url": "https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/51fcbb4f-33ff-11ef-bfe5-fa163e15d75b/fortios-v7.6.0-release-notes.pdf",
@@ -1510,6 +1519,15 @@
       "sha256": "79edd24e49939dafa16ba12e6f04cd31329a5d24a402828300ae0111d0a9def1"
     },
     {
+      "version": "7.6.9",
+      "branch": "7.6",
+      "pdf_url": "https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/b6767486-e39a-11f1-831c-8acd96f18539/fortios-v7.6.9-release-notes.pdf",
+      "etag": "d2e1018cf147c6b6db80c52fa4586d2e",
+      "last_modified": "Mon, 30 Nov 2026 20:38:35 GMT",
+      "size": 990626,
+      "sha256": "254cc7a1035533a1843455852bac0ad3997365944568e762032966b6b6042916"
+    },
+    {
       "version": "8.0.0",
       "branch": "8.0",
       "pdf_url": "https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/d94b0a41-2dee-11f1-b31d-02356ffb40d9/fortios-v8.0.0-release-notes.pdf",
@@ -1535,6 +1553,15 @@
       "last_modified": "Mon, 23 Nov 2026 21:47:26 GMT",
       "size": 306300,
       "sha256": "8a55eb62cc46f3dba6c3beea72c7f7b34985aefbd5b4323ce03b4da0d154ed79"
+    },
+    {
+      "version": "8.0.3",
+      "branch": "8.0",
+      "pdf_url": "https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/5604a9d9-e8ee-11f1-831c-8acd96f18539/fortios-v8.0.3-release-notes.pdf",
+      "etag": "ff9979925c5d915cc802a2ef06133529",
+      "last_modified": "Mon, 30 Nov 2026 16:44:57 GMT",
+      "size": 302128,
+      "sha256": "ddca2783e903eea923c7ac228dc0b6796d323a99af96ccf30311b566c65c6795"
     }
   ]
 }

@@ -1558,10 +1558,10 @@
       "version": "8.0.3",
       "branch": "8.0",
       "pdf_url": "https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/5604a9d9-e8ee-11f1-831c-8acd96f18539/fortios-v8.0.3-release-notes.pdf",
-      "etag": "ff9979925c5d915cc802a2ef06133529",
-      "last_modified": "Mon, 30 Nov 2026 16:44:57 GMT",
-      "size": 302128,
-      "sha256": "ddca2783e903eea923c7ac228dc0b6796d323a99af96ccf30311b566c65c6795"
+      "etag": "ed102bd063e31efb88dc045ae098ceba",
+      "last_modified": "Thu, 03 Dec 2026 14:20:45 GMT",
+      "size": 303515,
+      "sha256": "200449f7c37508bd79048bb3ef2ce526ddd7aa2f18fa37580439f1bdfa235edc"
     }
   ]
 }

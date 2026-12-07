@@ -1432,10 +1432,10 @@
       "version": "7.4.14",
       "branch": "7.4",
       "pdf_url": "https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/d1eb2126-e397-11f1-831c-8acd96f18539/fortios-v7.4.14-release-notes.pdf",
-      "etag": "0c38f7da9db0a452aa33f160464818de",
-      "last_modified": "Mon, 30 Nov 2026 16:44:01 GMT",
-      "size": 611186,
-      "sha256": "ef7fd6ae5630f5dcc20700f7189baaceea3de95968a92366c24a4102cd04220e"
+      "etag": "bf82ff2481061e8fadff19f0221142f1",
+      "last_modified": "Fri, 04 Dec 2026 19:38:53 GMT",
+      "size": 614823,
+      "sha256": "fd6488f841c7c3a59b79e8f52a2ec2dc0a1fbab74b790e8565966311cb9001fe"
     },
     {
       "version": "7.6.0",

@@ -1255,10 +1255,10 @@
       "version": "7.2.9",
       "branch": "7.2",
       "pdf_url": "https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/4c8341e6-5113-11ef-bfe5-fa163e15d75b/fortios-v7.2.9-release-notes.pdf",
-      "etag": "fcf915bbca4305bbad7853aaa984ed04",
-      "last_modified": "Mon, 20 Jul 2026 23:52:21 GMT",
-      "size": 1521880,
-      "sha256": "13d7b2fc3a6a90d36f798ed7273ad75bdd4bc54d2017c407c9933f5427febb71"
+      "etag": "3912d45b15e04c1c3ff1d0b78caeecfc",
+      "last_modified": "Mon, 07 Dec 2026 20:28:12 GMT",
+      "size": 1509340,
+      "sha256": "b1d4cdce93115bcad19fefe17a91fac0829ddfa337c50ec6c2f10b4ad82a2964"
     },
     {
       "version": "7.2.10",
@@ -1354,10 +1354,10 @@
       "version": "7.4.5",
       "branch": "7.4",
       "pdf_url": "https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/e1d6cdf0-59c9-11ef-bfe5-fa163e15d75b/fortios-v7.4.5-release-notes.pdf",
-      "etag": "aae331d692fac0f73d00998ff79dd921",
-      "last_modified": "Fri, 13 Nov 2026 18:48:43 GMT",
-      "size": 817060,
-      "sha256": "c2e5105a29dfb3f5795952204df0a7ee9b7036f6455c526fe9e180e54fc5435c"
+      "etag": "fd130810da1cd978d8ea91f44c9a31cf",
+      "last_modified": "Mon, 07 Dec 2026 20:44:25 GMT",
+      "size": 817387,
+      "sha256": "63de2da67047b75810203def25b1601719c18fee483dd31b9894350b1a9f74cf"
     },
     {
       "version": "7.4.6",
@@ -1396,10 +1396,10 @@
       "version": "7.4.10",
       "branch": "7.4",
       "pdf_url": "https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/581bebcb-ecd0-11f0-8b43-d2943efe5b2f/fortios-v7.4.10-release-notes.pdf",
-      "etag": "376bda94687b77dff4e33b1109863a0b",
-      "last_modified": "Mon, 23 Nov 2026 22:05:37 GMT",
-      "size": 707019,
-      "sha256": "4adcb4aba531a4eb545379eca59f357d63fc5aac3ab063467ab1d70568bad285"
+      "etag": "6fd712ca007f4ba827f506051537db42",
+      "last_modified": "Mon, 07 Dec 2026 20:58:22 GMT",
+      "size": 708025,
+      "sha256": "c0ab8be5e208f0cf4d0df2dcd7cbc9210328f10de605250e7343f9394f9152cc"
     },
     {
       "version": "7.4.11",

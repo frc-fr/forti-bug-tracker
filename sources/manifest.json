@@ -1387,37 +1387,37 @@
       "version": "7.4.9",
       "branch": "7.4",
       "pdf_url": "https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/9f33f7cf-9804-11f0-855d-6af4c3636dc7/fortios-v7.4.9-release-notes.pdf",
-      "etag": "32d307035a3070a744070a2ba653a191",
-      "last_modified": "Mon, 23 Nov 2026 21:32:28 GMT",
-      "size": 749791,
-      "sha256": "7be0919c240e3b2c2d2cf247956a51070ec9c5c61fc0c3512cd207e37d279712"
+      "etag": "3a3d4767d2ce5f2a92338d573f01d20c",
+      "last_modified": "Tue, 08 Dec 2026 21:34:49 GMT",
+      "size": 750344,
+      "sha256": "57d3ea3027b40c1d2138fbdae16ba07e5f4cddbb3b2a377bfe4a7e1650f9ac49"
     },
     {
       "version": "7.4.10",
       "branch": "7.4",
       "pdf_url": "https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/581bebcb-ecd0-11f0-8b43-d2943efe5b2f/fortios-v7.4.10-release-notes.pdf",
-      "etag": "6fd712ca007f4ba827f506051537db42",
-      "last_modified": "Mon, 07 Dec 2026 20:58:22 GMT",
-      "size": 708025,
-      "sha256": "c0ab8be5e208f0cf4d0df2dcd7cbc9210328f10de605250e7343f9394f9152cc"
+      "etag": "4636220bc8e34c7991f2bef2e0b4005a",
+      "last_modified": "Tue, 08 Dec 2026 21:33:10 GMT",
+      "size": 708568,
+      "sha256": "342a499b2a9d661baec5269952b9507cd3516ca892f16c10b0a193325a412c12"
     },
     {
       "version": "7.4.11",
       "branch": "7.4",
       "pdf_url": "https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/29368ec8-faf1-11f0-8b43-d2943efe5b2f/fortios-v7.4.11-release-notes.pdf",
-      "etag": "2b89d7affc71d34fe1ea2fdb3256c340",
-      "last_modified": "Wed, 25 Nov 2026 18:57:27 GMT",
-      "size": 611410,
-      "sha256": "4ded2f40e0a1be638a3efa5d384261dcd16a8b496ea1e483cef1cf66c2a09887"
+      "etag": "a2fb3306572ddb47f52749f74828d9ea",
+      "last_modified": "Tue, 08 Dec 2026 21:38:18 GMT",
+      "size": 611957,
+      "sha256": "c55d88d216d1714ab592c158d660d6e6c2a4314f45ae6ed99e29b63c59b7e0df"
     },
     {
       "version": "7.4.12",
       "branch": "7.4",
       "pdf_url": "https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/0927b474-47e2-11f1-b31d-02356ffb40d9/fortios-v7.4.12-release-notes.pdf",
-      "etag": "caaba9350e9e1e0bc76b4f0c3ccccbd2",
-      "last_modified": "Mon, 23 Nov 2026 22:49:18 GMT",
-      "size": 685550,
-      "sha256": "ce719cbd914af0513dfcc828e8ade1ea995365400f187c3a8d4f0be3ae10aaca"
+      "etag": "d5984e2bb05b6cb115f9df9c863c0988",
+      "last_modified": "Tue, 08 Dec 2026 21:36:53 GMT",
+      "size": 686086,
+      "sha256": "2fd776c1164b462b50d7113d4225526d19cf7381695cda8ae4b7554f835dd5fa"
     },
     {
       "version": "7.4.13",
@@ -1432,10 +1432,10 @@
       "version": "7.4.14",
       "branch": "7.4",
       "pdf_url": "https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/d1eb2126-e397-11f1-831c-8acd96f18539/fortios-v7.4.14-release-notes.pdf",
-      "etag": "bf82ff2481061e8fadff19f0221142f1",
-      "last_modified": "Fri, 04 Dec 2026 19:38:53 GMT",
-      "size": 614823,
-      "sha256": "fd6488f841c7c3a59b79e8f52a2ec2dc0a1fbab74b790e8565966311cb9001fe"
+      "etag": "4576ec2d49b5f07ecb59b1445cc5a895",
+      "last_modified": "Tue, 08 Dec 2026 18:15:29 GMT",
+      "size": 611580,
+      "sha256": "ec8b27c52a4c96740a692b993adb77af6b4f76b082f6cfa097865493cd94432b"
     },
     {
       "version": "7.6.0",
@@ -1522,10 +1522,10 @@
       "version": "7.6.9",
       "branch": "7.6",
       "pdf_url": "https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/b6767486-e39a-11f1-831c-8acd96f18539/fortios-v7.6.9-release-notes.pdf",
-      "etag": "5e75efa1e82b9747dd9f176dd69b6840",
-      "last_modified": "Tue, 08 Dec 2026 16:56:02 GMT",
-      "size": 993236,
-      "sha256": "b6da9d6eb4423a9e75f27812ecce781196f81ccf31ba4c9fc4539efa3d238bba"
+      "etag": "f1cb91f70f0bdd187dedd63a85012118",
+      "last_modified": "Tue, 08 Dec 2026 18:24:55 GMT",
+      "size": 993884,
+      "sha256": "c22103008441f9574ae23a5516d20d911d7fd297ea61b6771d8c4b4acc327612"
     },
     {
       "version": "8.0.0",

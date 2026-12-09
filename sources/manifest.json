@@ -1495,10 +1495,10 @@
       "version": "7.6.6",
       "branch": "7.6",
       "pdf_url": "https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/55b9f238-fafc-11f0-8b43-d2943efe5b2f/fortios-v7.6.6-release-notes.pdf",
-      "etag": "23ae566718a77215d9fb317b6bd82f49",
-      "last_modified": "Tue, 08 Dec 2026 17:27:56 GMT",
-      "size": 986969,
-      "sha256": "818ea8efddc9cbd69fcbe87e174005e30fc4c85bc5fea8367dbf21af4644e246"
+      "etag": "2f06acf3e5910dfebbd84e9999c8c5c1",
+      "last_modified": "Wed, 09 Dec 2026 16:40:07 GMT",
+      "size": 987294,
+      "sha256": "31368afa0e7976bb6c6c1c4d87968f7a0d3c30ff331e9588238f1534fb8a11ca"
     },
     {
       "version": "7.6.7",

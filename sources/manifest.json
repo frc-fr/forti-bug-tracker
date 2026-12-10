@@ -1432,10 +1432,10 @@
       "version": "7.4.14",
       "branch": "7.4",
       "pdf_url": "https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/d1eb2126-e397-11f1-831c-8acd96f18539/fortios-v7.4.14-release-notes.pdf",
-      "etag": "4576ec2d49b5f07ecb59b1445cc5a895",
-      "last_modified": "Tue, 08 Dec 2026 18:15:29 GMT",
-      "size": 611580,
-      "sha256": "ec8b27c52a4c96740a692b993adb77af6b4f76b082f6cfa097865493cd94432b"
+      "etag": "7135f20fb836d332103cbb5b1be6a014",
+      "last_modified": "Wed, 09 Dec 2026 22:55:14 GMT",
+      "size": 612058,
+      "sha256": "1e1cf7dc42a3b4337f73af6b05cc7e7a48b2d72bf2e8c36e41a043705854cd3b"
     },
     {
       "version": "7.6.0",
@@ -1558,10 +1558,10 @@
       "version": "8.0.3",
       "branch": "8.0",
       "pdf_url": "https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/5604a9d9-e8ee-11f1-831c-8acd96f18539/fortios-v8.0.3-release-notes.pdf",
-      "etag": "ed102bd063e31efb88dc045ae098ceba",
-      "last_modified": "Thu, 03 Dec 2026 14:20:45 GMT",
-      "size": 303515,
-      "sha256": "200449f7c37508bd79048bb3ef2ce526ddd7aa2f18fa37580439f1bdfa235edc"
+      "etag": "ed3a02d126ecce0d6ad93681d3c710dc",
+      "last_modified": "Wed, 09 Dec 2026 22:40:11 GMT",
+      "size": 303944,
+      "sha256": "feeaa21b27e3ee407204dcb39b5a62c57a7369243bca72b667f842010739d5d5"
     }
   ]
 }

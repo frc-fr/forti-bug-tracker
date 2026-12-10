@@ -218,5 +218,7 @@
   {"date": "2026-12-08", "version": "7.6.7", "kind": "fixed_added", "bugs": ["1237014", "1261185", "1288059"]},
   {"date": "2026-12-08", "version": "7.6.8", "kind": "fixed_added", "bugs": ["1286578"]},
   {"date": "2026-12-08", "version": "8.0.0", "kind": "fixed_added", "bugs": ["1150637", "1230677", "1237014", "1264595"]},
-  {"date": "2026-12-08", "version": "8.0.1", "kind": "fixed_added", "bugs": ["1286578", "1292290"]}
+  {"date": "2026-12-08", "version": "8.0.1", "kind": "fixed_added", "bugs": ["1286578", "1292290"]},
+  {"date": "2026-12-10", "version": "7.4.14", "kind": "known_added", "bugs": ["1360579"]},
+  {"date": "2026-12-10", "version": "8.0.3", "kind": "known_added", "bugs": ["1360579"]}
 ]

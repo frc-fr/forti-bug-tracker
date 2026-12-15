@@ -1522,10 +1522,10 @@
       "version": "7.6.9",
       "branch": "7.6",
       "pdf_url": "https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/b6767486-e39a-11f1-831c-8acd96f18539/fortios-v7.6.9-release-notes.pdf",
-      "etag": "a9f3c22c3c16004e747e35ca7155af6f",
-      "last_modified": "Thu, 10 Dec 2026 15:50:09 GMT",
-      "size": 995490,
-      "sha256": "9b6907113037e6a156f57c4c246bb514e110fc99cc4966c49d12a54c2cbdf689"
+      "etag": "bb676fe62a07575186bbf4b5c3b7c11e",
+      "last_modified": "Mon, 14 Dec 2026 19:26:34 GMT",
+      "size": 996239,
+      "sha256": "0241053ee44bf6474078a3dc05259a44436f686078efcb16ca883b016d6bc284"
     },
     {
       "version": "8.0.0",

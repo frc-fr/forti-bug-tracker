@@ -127,18 +127,30 @@ def update_manifest(path: Path, client: Client, check_all: bool = True) -> Dict[
     manifest = load_manifest(path)
     active = active_branches(manifest, date.today())
     seed = max(manifest, key=version_key) if manifest else SEED_VERSION
-    versions = sorted(set(list_versions(client, seed)) | set(manifest), key=version_key)
+    try:
+        found = list_versions(client, seed)
+    except (RuntimeError, OSError) as error:
+        log.error("list of versions not read: %s", error)
+        found = []
+    versions = sorted(set(found) | set(manifest), key=version_key)
     log.info("%d versions listed, %d already known", len(versions), len(manifest))
 
     for version in versions:
         entry = manifest.get(version)
         if entry and not check_all and entry["branch"] not in active:
             continue
-        state = object_state(client, entry["pdf_url"]) if entry else None
-        if state is None:
-            # New version, or the known URL is gone: the page has the current one.
-            url = discover_pdf(client, version)
-            state = object_state(client, url) if url else None
+        try:
+            state = object_state(client, entry["pdf_url"]) if entry and entry.get("pdf_url") else None
+            gone = state is None
+            if gone:
+                # New version, or the known URL is gone: the page has the current one.
+                url = discover_pdf(client, version)
+                state = object_state(client, url) if url else None
+        except (RuntimeError, OSError) as error:
+            # As it was: checked again on the next run. The other versions go on.
+            log.error("%s not checked: %s", version, error)
+            continue
+        if gone:
             entry = entry or {"version": version, "branch": branch_of(version)}
             manifest[version] = entry
             entry["pdf_url"] = url
@@ -163,12 +175,16 @@ def download_web_notes(manifest: Dict[str, dict], cache: Path, client: Client) -
     for version, entry in manifest.items():
         if not entry.get("unavailable"):
             continue
-        response = client.request("GET", PAGE_URL.format(version=version))
-        urls = chapter_urls(response.text, version) if response.status_code == 200 else {}
-        if not all(name in urls for name in CHAPTERS):
-            log.error("%s: web chapters not found", version)
+        try:
+            response = client.request("GET", PAGE_URL.format(version=version))
+            urls = chapter_urls(response.text, version) if response.status_code == 200 else {}
+            if not all(name in urls for name in CHAPTERS):
+                log.error("%s: web chapters not found", version)
+                continue
+            pages = {name: client.request("GET", DOCS_URL + url) for name, url in urls.items()}
+        except (RuntimeError, OSError) as error:
+            log.error("%s: web chapters not read: %s", version, error)
             continue
-        pages = {name: client.request("GET", DOCS_URL + url) for name, url in urls.items()}
         if any(page.status_code != 200 for page in pages.values()):
             log.error("%s: web chapters not reachable", version)
             continue
@@ -190,10 +206,15 @@ def download_pdfs(manifest: Dict[str, dict], cache: Path, client: Client) -> Lis
         if target.exists() and stamp.exists() and stamp.read_text() == entry["etag"]:
             entry.setdefault("sha256", hashlib.sha256(target.read_bytes()).hexdigest())
             continue
-        response = client.request("GET", entry["pdf_url"])
-        response.raise_for_status()
-        if not response.content.startswith(b"%PDF"):
-            raise RuntimeError(f"{version}: {entry['pdf_url']} is not a PDF")
+        try:
+            response = client.request("GET", entry["pdf_url"])
+            response.raise_for_status()
+            if not response.content.startswith(b"%PDF"):
+                raise RuntimeError(f"{entry['pdf_url']} is not a PDF")
+        except (RuntimeError, OSError) as error:
+            # Its stamp stays the old one: downloaded on the next run. The other PDFs go on.
+            log.error("%s not downloaded: %s", version, error)
+            continue
         target.write_bytes(response.content)
         stamp.write_text(entry["etag"])
         entry["sha256"] = hashlib.sha256(response.content).hexdigest()

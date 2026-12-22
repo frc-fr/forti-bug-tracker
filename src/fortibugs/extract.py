@@ -126,8 +126,6 @@ def extract_all(manifest_path: Path, cache: Path, output: Path, changes_path: Pa
     for version in sorted(set(manifest) | cached, key=version_key):
         entry = manifest.get(version, {})
         unavailable = bool(entry.get("unavailable"))
-        if version not in cached and not unavailable:
-            continue  # Not downloaded yet.
         total += 1
         target = output / f"{version}.json"
         old = read_previous(target)
@@ -143,6 +141,9 @@ def extract_all(manifest_path: Path, cache: Path, output: Path, changes_path: Pa
         if unavailable and document is not None and not pdf:
             findings.append(report.finding("left_out", "web_notes", url, "", [],
                                            "the PDF cannot be reached: the web version of the notes is read instead"))
+        elif version not in cached and not unavailable:
+            findings.append(report.finding("unreachable", "http", entry.get("pdf_url") or url, "", [],
+                                           "the PDF could not be downloaded: tried again on the next run"))
         elif unavailable:
             findings.append(report.finding("unreachable", "http", entry.get("pdf_url") or url, "", [],
                                            "the PDF cannot be reached: its last reading stays"))

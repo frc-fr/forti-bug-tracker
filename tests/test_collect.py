@@ -50,3 +50,22 @@ def test_routine_run_skips_dormant_branches_but_finds_new_versions(tmp_path, mon
 
 def test_full_run_checks_everything(tmp_path, monkeypatch):
     assert run(tmp_path, monkeypatch, True) == ["7.0.1", "7.0.2", "7.6.0", "7.6.1"]
+
+
+def test_a_network_failure_only_skips_its_version(tmp_path, monkeypatch):
+    def state(client, url):
+        if "7.6.0" in url:
+            raise RuntimeError("giving up after 4 attempts")
+        return {"etag": "new", "last_modified": "Mon, 01 Jun 2026 00:00:00 GMT", "size": 1}
+
+    def listing(client, seed):
+        raise RuntimeError("giving up after 4 attempts")
+
+    path = tmp_path / "manifest.json"
+    collect.save_manifest(path, {v: {"version": v, "branch": "7.6", "pdf_url": f"https://example.test/{v}.pdf", "etag": "old"}
+                                 for v in ("7.6.0", "7.6.1")})
+    monkeypatch.setattr(collect, "list_versions", listing)
+    monkeypatch.setattr(collect, "object_state", state)
+    manifest = collect.update_manifest(path, None)
+    assert manifest["7.6.0"]["etag"] == "old" and "unavailable" not in manifest["7.6.0"]
+    assert manifest["7.6.1"]["etag"] == "new"
